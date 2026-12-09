@@ -13,7 +13,5 @@ Me interesa usar la IA y el desarrollo para resolver necesidades reales de empre
 
 ## Proyectos destacados
 
-## Tecnologías
-
 ## Contacto
 [LinkedIn](https://www.linkedin.com/in/diegomunozgonzalez04/) · gonzdiego77@gmail.com
