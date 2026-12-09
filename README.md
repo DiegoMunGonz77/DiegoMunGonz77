@@ -11,5 +11,8 @@ Me interesa usar la IA y el desarrollo para resolver necesidades reales de empre
 - Contenido con IA para marketing
 - Automatización de procesos
 
+## Tecnologías
+Python · Shopify · Liquid · HTML, CSS y JavaScript · SQL · Git
+
 ## Contacto
 [LinkedIn](https://www.linkedin.com/in/diegomunozgonzalez04/) · gonzdiego77@gmail.com
