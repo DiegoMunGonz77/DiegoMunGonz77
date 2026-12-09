@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hola, soy Diego Muñoz González
 
-<!--
-**DiegoMunGonz77/DiegoMunGonz77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería en Inteligencia Artificial** en la IBERO León, y practicante de desarrollo web y contenido digital en MENToRIA Studio.
 
-Here are some ideas to get you started:
+Me interesa usar la IA y el desarrollo para resolver necesidades reales de empresas y negocios.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## En qué trabajo
+- Aprendizaje automático y aprendizaje profundo
+- Análisis y visualización de datos
+- Desarrollo y mantenimiento web
+- Contenido con IA para marketing
+- Automatización de procesos
+
+## Proyectos destacados
+
+## Tecnologías
+
+## Contacto
+[LinkedIn](https://www.linkedin.com/in/diegomunozgonzalez04/) · gonzdiego77@gmail.com
